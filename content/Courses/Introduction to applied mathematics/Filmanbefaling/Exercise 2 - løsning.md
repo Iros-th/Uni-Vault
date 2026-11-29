@@ -190,22 +190,18 @@ Dagmars og Alvins Pearson-vægtede tal er tydeligt i stykker (14.48 og -0.35 på
 | Pearson, vægtet korrigeret | 2.865 |
 | Pearson, vægtet | 3.138 |
 
-**Vores konklusion.** På denne gruppe er den euklidiske naboskare den, man kan stole på. Euklidisk vægtet korrigeret har den laveste stabile fejl (MAE 0.729), og de simple gennemsnit ligger lige bag. Grunden er enkel: euklidisk similaritet er altid positiv, så dens vægtede formler opfører sig pænt. De to Pearson-vægtede metoder eksploderer og kan ikke bruges, som de er beregnet.
+**Vores konklusion: euklidisk vægtet korrigeret.** Den rammer lavest (MAE 0.729) og er samtidig den mest pålidelige. To grunde. For det første ligger euklidisk similaritet altid i $(0,1]$, så nævneren $\sum s$ i vægtningen aldrig kommer tæt på nul, og prædiktionen bliver på skalaen. For det andet trækker korrektionen hver nabos eget niveau fra, hvilket hjælper her, hvor folk bedømmer forskelligt (Alvin og Valentin giver generelt højt, Tobias og Valdemar lavere). Derfor slår den korrigerede udgave de to simple gennemsnit, der ligger lige bag (0.778).
 
-Med kun 6 personer og 6 film bliver ingen metode skarp. Datasættet er for lille til at fange, hvordan nogen egentlig bedømmer.
+Pearson er teoretisk det skarpere mål, fordi det fanger mønster uafhængigt af niveau, men på en skare på kun 3 naboer ophæver de negative similariteter hinanden i $\sum s$, og de vægtede Pearson-prædiktioner skrider helt (Dagmar 14.5, Alvin -0.35). Med flere naboer eller en stabiliseret vægt (divider med $\sum|s|$, eller drop negative naboer) ville Pearson forventeligt vinde. Som opgaven er sat op (k = 3, rå formel), er euklidisk vægtet korrigeret det rigtige valg.
 
-## Hvad mangler eller skal rettes i ex2
+Den dybere pointe er, at CF er skrøbelig på et 6x6-datasæt: en enkelt outlier (Alvins 2-tal) eller en afvigende smag (Valdemar) kan vende en prædiktion.
 
-> [!warning] Pearsons vægtede prædiktioner er i stykker, ikke bare unøjagtige
-> For Dagmar bliver Pearson vægtet og vægtet korrigeret til 14.48, og for Alvin bliver de -0.35 og 0.05. De ligger uden for skalaen 1 til 5, så det er fejl, ikke dårlige gæt.
->
-> **Årsag:** de 3 nærmeste Pearson-naboer indeholder negative similariteter, der næsten ophæver de positive. De vægtede formler dividerer med summen af similariteter $\sum s$, og når den sum er tæt på nul, eksploderer kvotienten.
->
-> **Fix før man stoler på Pearson vægtet:** divider med $\sum|s|$ i stedet for $\sum s$, eller drop naboer med negativ similaritet, eller brug flere end 3 naboer, så de negative ikke dominerer.
+## Forbehold
 
-- **Koden og rapportudkastet er uenige om opgave 6.** Notebooken (rå formel) gør euklidisk vægtet korrigeret til det bedste stabile valg. Gruppens rapportudkast brugte en renset Pearson og konkluderede Pearson vægtet korrigeret som bedst (MAE 0.730). De to skal stemmes af, så teksten passer med koden. Bestem hvilken Pearson-håndtering der er den officielle, og brug ét sæt tal overalt.
-- **Opgave 6's diskussion kan styrkes.** Det er værd at skrive klart i rapporten, hvorfor euklidisk forbliver sikker (altid positiv), og Pearson kan gå i stykker (går negativ på et lille datasæt), med Dagmar og Alvin som de gennemregnede eksempler.
-- Diskussionsspørgsmålene i det længere rapportudkast (Pearson vs euklidisk i teorien, item-based vs user-based, top 50 IMDB) hører **ikke** til ex2. De hører til slutrapporten, så de er uden for denne note.
+> [!warning] Pearsons vægtede prædiktioner er i stykker på et så lille datasæt
+> For Dagmar bliver Pearson vægtet og vægtet korrigeret til 14.48, og for Alvin bliver de -0.35 og 0.05, altså uden for skalaen 1 til 5. Årsagen er, at de 3 nærmeste Pearson-naboer indeholder negative similariteter, der næsten ophæver de positive, så nævneren $\sum s$ bliver tæt på nul. Vil man bruge Pearson-vægtning, skal man dividere med $\sum|s|$, droppe naboer med negativ similaritet, eller bruge flere naboer.
+
+De bredere diskussionsspørgsmål (Pearson vs euklidisk i teorien, item-based vs user-based, top 50 IMDB) hører til slutrapporten og står i [[Courses/Introduction to applied mathematics/Filmanbefaling/Rapport - Filmanbefaling|rapporten]].
 
 ## Links
 

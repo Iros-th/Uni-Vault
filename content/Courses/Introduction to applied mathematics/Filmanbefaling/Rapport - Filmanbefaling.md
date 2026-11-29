@@ -102,8 +102,8 @@ Gennemsnitlig absolut fejl over alle 6 personer, per kombination:
 | Pearson, vægtet korrigeret | 2.865 |
 | Pearson, vægtet | 3.138 |
 
-> [!tip] Hvad virker bedst
-> **Euklidisk vægtet korrigeret** har den laveste stabile fejl (MAE 0.729), og de to simple gennemsnit ligger lige bag (0.778). Euklidisk similaritet er altid positiv, så de vægtede formler opfører sig pænt. Den korrigerede udgave hjælper yderligere ved at tage højde for, at folk bedømmer på forskellige niveauer.
+> [!tip] Hvad virker bedst (opgave 6)
+> **Euklidisk vægtet korrigeret** er både lavest (MAE 0.729) og mest pålidelig. Euklidisk similaritet ligger altid i $(0,1]$, så nævneren $\sum s$ i vægtningen aldrig kommer tæt på nul, og prædiktionen bliver på skalaen. Korrektionen trækker desuden hver nabos eget niveau fra, hvilket hjælper her, hvor folk bedømmer forskelligt (Alvin og Valentin højt, Tobias og Valdemar lavere), og det er derfor den slår de to simple gennemsnit (0.778), der ellers ligger lige bag. Pearson er teoretisk det skarpere mål, men på kun 3 naboer ophæver de negative similariteter hinanden i $\sum s$, så de vægtede Pearson-prædiktioner skrider (Dagmar 14.5, Alvin -0.35). Med flere naboer eller en stabiliseret vægt ville Pearson forventeligt vinde; som opgaven er sat op, er euklidisk vægtet korrigeret det rigtige valg.
 
 > [!warning] Svaghed vi fandt: Pearson-vægtning er ustabil på et lille datasæt
 > For Dagmar giver Pearson vægtet og vægtet korrigeret 14.48, og for Alvin -0.35 og 0.05. Begge ligger uden for skalaen 1 til 5, så det er fejl, ikke dårlige gæt.
