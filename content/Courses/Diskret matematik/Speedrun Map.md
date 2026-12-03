@@ -12,6 +12,8 @@ tags:
 
 # Speedrun Map: Diskret matematik
 
+Kursus 01017 Diskret matematik, 5 ECTS. Kursusindholdet i kursusbasen: logik, mængder, funktioner, relationer, induktion og rekursion, modulær aritmetik, talteori, binomialkoefficienter og identiteter, inklusion-eksklusion samt endelige og uendelige grafer. Ugeplanen følger Rosen (2025-udgaven eller 8. udgave) og kapitel 6 i Beelen et al.
+
 Emnerne står i den rækkefølge, der bygger bedst oven på hinanden. Se [[Courses/Diskret matematik/Diskret matematik|kursusforsiden]].
 
 Emne 1 til 5 bygger på [[Courses/Diskret matematik/Aflevering 1|Aflevering 1]] (opgave A til F dækker logik, prædikatlogik, mængder, funktioner, inverse billeder og endelige mængder), [[Courses/Diskret matematik/Begreber|Begreber]] og [[Formelsamling/Diskret matematik|Formelsamlingen]] (logiske ligheder, mængdelære, kombinatorik, summer). Se også [[Flashcards/Discrete Math Flashcards|flashcards]] og [[Self-Tests/Diskret matematik Test|selvtesten]].
@@ -29,8 +31,9 @@ Emne 1 til 5 bygger på [[Courses/Diskret matematik/Aflevering 1|Aflevering 1]] 
 | 5 | Bevismetoder og induktion |
 | 6 | Kombinatorik og tælling |
 | 7 | Relationer |
-| 8 | Boolsk algebra og logiske kredse |
-| 9 | Rekursion, summer og talteori |
+| 8 | Rekursion og talteori |
+| 9 | Grafteori og Cantor-Schröder-Bernstein |
+| 10 | Polynomier og den udvidede euklidiske algoritme |
 
 ## 1. Udsagnslogik
 
@@ -229,39 +232,69 @@ Emne 1 til 5 bygger på [[Courses/Diskret matematik/Aflevering 1|Aflevering 1]] 
 
 ---
 
-## 8. Boolsk algebra og logiske kredse
+## 8. Rekursion og talteori
 
-### 8.1 Logiske porte og boolske udtryk (ca. 1,5 t)
-- **Porte:** NOT, AND, OR, NAND, NOR, XOR, XNOR.
-- **Fra kredsløb til ligning** og omvendt.
-
-**Ressourcer:** [★ Jitty: Introduction to Logic Gates](https://www.youtube.com/watch?v=pUoljIrYSFU) · [★ Jitty: Digital Logic Circuits and Truth Tables](https://www.youtube.com/watch?v=Dg21uMzlUMo) · [★ Jitty: How to Convert Digital Logic Circuits to Boolean Equations](https://www.youtube.com/watch?v=2IuNQQxhB4Y)
-
-### 8.2 Boolsk algebra og normalformer (ca. 1,5 t)
-- **Love:** samme som logiske ligheder (De Morgan, distributiv).
-- **Minterm / sum af produkter** og maxterm / produkt af summer.
-
-**Ressourcer:** [★ Jitty: Introduction to Boolean Algebra](https://www.youtube.com/watch?v=3yAlsnyLsSc) · [★ Jitty: Properties of Boolean Algebra](https://www.youtube.com/watch?v=zd54mpsijeA) · [★ Jitty: Boolean Algebra Practice Problems](https://www.youtube.com/watch?v=p1olXcSW97g) · [★ Jitty: Minterms and Sums of Products](https://www.youtube.com/watch?v=7fpDf5CW1ow) · [★ Jitty: Maxterms and Product of Sums](https://www.youtube.com/watch?v=9dCOSM8xfC8)
-
-### Mastery checklist: boolsk algebra
-
----
-
-## 9. Rekursion, summer og talteori
-
-### 9.1 Summer og rekursionsligninger (ca. 1,5 t)
+### 8.1 Rekursion og strukturel induktion (ca. 1,5 t)
+- **Rekursiv definition:** basistilfælde plus en regel der bygger nye led ud fra tidligere (Fibonacci $f_n=f_{n-1}+f_{n-2}$).
+- **Strukturel induktion:** vis egenskaben for basiselementerne og at den bevares af den rekursive regel.
 - **Summer:** $\sum i=n(n+1)/2$ og $\sum i^2=n(n+1)(2n+1)/6$ (bevises ved induktion).
-- **Rekursion:** definér en følge ud fra tidligere led (Fibonacci).
 
 **Ressourcer:** [TrevTutor: Recurrence Relations](https://www.youtube.com/watch?v=eAaP4XaB8hM) · [SawFin Mathematics: Recurrence Relations](https://www.youtube.com/watch?v=QaAQ-bKCUME) · [★ Jitty: Python Part 18, Recursion (Fibonacci, factorial)](https://www.youtube.com/watch?v=XEhNGKCbnFg)
 
-### 9.2 Modulær aritmetik (ca. 1,5 t)
-- **Kongruens:** $a\equiv b\pmod m$.
+### 8.2 Delelighed og modulær aritmetik (ca. 1,5 t)
+- **Delelighed:** $a\mid b$ hvis $b=ak$ for et heltal $k$; divisionsalgoritmen $a=dq+r$ med $0\le r<d$.
+- **Kongruens:** $a\equiv b\pmod m$ hvis $m\mid a-b$.
 - **Regneregler** for $+$ og $\cdot$ modulo $m$.
 
 **Ressourcer:** [★ Jitty: Introduction to Modular Arithmetic](https://www.youtube.com/watch?v=cYRjNOe_5uc)
 
+### 8.3 Primtal, største fælles divisor og Euklids algoritme (ca. 1,5 t)
+- **Aritmetikkens fundamentalsætning:** ethvert heltal $n>1$ er et entydigt produkt af primtal.
+- **Euklids algoritme:** $\gcd(a,b)=\gcd(b,a\bmod b)$, gentaget til resten er 0.
+- **Bézouts identitet:** der findes heltal $s,t$ med $\gcd(a,b)=sa+tb$.
+
+### 8.4 Kongruenser og den kinesiske restsætning (ca. 1,5 t)
+- **Invers modulo $m$:** $\bar a$ med $a\bar a\equiv1\pmod m$ findes netop når $\gcd(a,m)=1$.
+- **Lineær kongruens** $ax\equiv b\pmod m$ løses ved at gange med $\bar a$.
+- **Kinesisk restsætning:** for parvis indbyrdes primiske $m_1,\dots,m_n$ har systemet $x\equiv a_i\pmod{m_i}$ en entydig løsning modulo $m=m_1\cdots m_n$, nemlig $x=\sum a_iM_iy_i$ med $M_i=m/m_i$ og $y_i\equiv M_i^{-1}\pmod{m_i}$.
+
 ### Mastery checklist: rekursion og talteori
+
+---
+
+## 9. Grafteori og Cantor-Schröder-Bernstein
+
+### 9.1 Grafer og grundbegreber (ca. 2 t)
+- **Graf** $G=(V,E)$: knuder og kanter; simple grafer, multigrafer og orienterede grafer.
+- **Håndtrykssætningen:** $\sum_{v\in V}\deg(v)=2|E|$, så antallet af knuder med ulige grad er lige.
+- **Særlige grafer:** $K_n$, $C_n$, $K_{m,n}$; en graf er bipartit netop når den ikke har en kreds af ulige længde.
+- **Repræsentation:** nabolister og nabomatricer; isomorfi af grafer.
+
+### 9.2 Sammenhæng, Euler- og Hamilton-veje (ca. 1,5 t)
+- **Vej, kreds og sammenhængende graf**; sammenhængskomponenter.
+- **Euler-kreds:** en sammenhængende multigraf har en Euler-kreds netop når alle knuder har lige grad, og en Euler-vej netop når præcis 0 eller 2 knuder har ulige grad.
+- **Hamilton-kreds:** besøger hver knude præcis én gang; ingen simpel nødvendig og tilstrækkelig betingelse kendes.
+
+### 9.3 Cantor-Schröder-Bernstein-sætningen (ca. 1 t)
+- **Sætning:** findes injektioner $f:A\to B$ og $g:B\to A$, så findes en bijektion mellem $A$ og $B$, dvs. $|A|=|B|$.
+- **Grafteoretisk bevis:** betragt den (muligvis uendelige) graf med kanterne $a\to f(a)$ og $b\to g(b)$; hver komponent er en endelig kreds, en tovejs uendelig vej eller en envejs uendelig vej, og i hver komponent kan bijektionen vælges som $f$ eller $g^{-1}$.
+
+### Mastery checklist: grafteori
+
+---
+
+## 10. Polynomier og den udvidede euklidiske algoritme
+
+### 10.1 Polynomiumsdivision og gcd (ca. 1,5 t)
+- **Divisionsalgoritmen for polynomier:** for $a(x)$ og $b(x)\neq0$ findes entydige $q(x),r(x)$ med $a=bq+r$ og $\deg r<\deg b$.
+- **Største fælles divisor** af polynomier er det normerede polynomium af højest grad der deler begge.
+- **Rødder:** $x_0$ er rod i $p$ netop når $(x-x_0)\mid p(x)$.
+
+### 10.2 Den udvidede euklidiske algoritme (ca. 1,5 t)
+- **Algoritme:** udfør Euklids algoritme og hold samtidig styr på koefficienterne, så $\gcd(a,b)=s\,a+t\,b$; virker for heltal og for polynomier.
+- **Anvendelse:** find inverse modulo $m$ (når $\gcd(a,m)=1$ giver $sa+tm=1$, at $s\equiv a^{-1}\pmod m$).
+
+### Mastery checklist: polynomier
 
 ---
 
