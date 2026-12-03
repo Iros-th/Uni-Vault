@@ -11,11 +11,13 @@ tags:
 
 # Speedrun Map: Introduction to Numerical Algorithms
 
+Kursus 02601 Introduktion til numeriske algoritmer (5 ECTS). Kursusindholdet i kursusbasen: approksimationer og afrundingsfejl, lineære ligningssystemer, interpolation, numerisk kvadratur, nulpunktsbestemmelse, lineær datafitting og sædvanlige differentialligninger, implementeret i Python. Lærebog: Cheney og Kincaid, *Numerical Mathematics and Computing*, 7. udgave.
+
 Emnerne står i den rækkefølge, der bygger bedst oven på hinanden. Hvert hovedemne har delemner, begreber og ressourcer. Se [[Courses/Introduction to Numerical Algorithms/Begreber|Begreber]] og [[Self-Tests/Numerical Algorithms Test|Numerical Algorithms Test]].
 
 Ressourcer: Jeffrey Chasnov (HKUST), *Numerical Methods for Engineers* (videoserie i kursusrækkefølge), blackpenredpen (bprp) og Steve Brunton. Supplement: MIT OCW [18.330 Introduction to Numerical Analysis](https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/) og [18.06SC Linear Algebra](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/).
 
-Forudsætninger: [[Courses/Matematik 1A/Speedrun Map|Matematik 1A]] (lineære systemer, egenværdier) og [[Courses/Differential Equations and Infinite Series/Speedrun Map|Differentialligninger og uendelige rækker]] (Taylor, ODE'er). Metoderne implementeres i Python, se [[Courses/Programming/Programming|Programming]] og [[Formelsamling/Programmering|Formelsamling: Programmering]].
+Forudsætninger: [[Courses/Matematik 1A/Speedrun Map|Matematik 1A]] (lineære systemer) og [[Courses/Differential Equations and Infinite Series/Speedrun Map|Differentialligninger og uendelige rækker]] (Taylor, ODE'er). Metoderne implementeres i Python, se [[Courses/Programming/Programming|Programming]] og [[Formelsamling/Programmering|Formelsamling: Programmering]].
 
 ## Oversigt
 
@@ -24,12 +26,11 @@ Forudsætninger: [[Courses/Matematik 1A/Speedrun Map|Matematik 1A]] (lineære sy
 | 1 | Tal, fejl og flydende tal |
 | 2 | Løsning af ikke-lineære ligninger (rodfinding) |
 | 3 | Lineære systemer: Gauss, LU, pivotering |
-| 4 | Kondition, stabilitet og iterative løsere |
+| 4 | Kondition, stabilitet og følsomhedsanalyse |
 | 5 | Interpolation |
 | 6 | Mindste kvadraters metode og datafitting |
 | 7 | Numerisk differentiation og integration |
 | 8 | Differentialligninger: Euler og Runge-Kutta |
-| 9 | Egenværdiproblemer (potensmetoden) |
 
 ## 1. Tal, fejl og flydende tal
 
@@ -123,7 +124,7 @@ Kerne i alle numeriske kurser og bruges i resten af faget (interpolation, mindst
 
 ---
 
-## 4. Kondition, stabilitet og iterative løsere
+## 4. Kondition, stabilitet og følsomhedsanalyse
 
 **Se også:** [[Courses/Introduction to Numerical Algorithms/Begreber|Begreber]] (Stability, Big-O).
 
@@ -136,14 +137,12 @@ Kerne i alle numeriske kurser og bruges i resten af faget (interpolation, mindst
 **Ressourcer:**
 - Chad M. Topaz: [Condition Number](https://www.youtube.com/watch?v=BVM3NAt6QoM). Blake Tabian: [Matrix Condition Number and Matrix Norms](https://www.youtube.com/watch?v=GDYmWtWWtNQ).
 
-### 4.2 Iterative metoder og kompleksitet
+### 4.2 Følsomhedsanalyse og effektivitet
 
-- **Metode** Jacobi og Gauss-Seidel: $x^{(k+1)}=\ldots$; konvergerer hvis $A$ er strengt diagonaldominant.
-- **Def.** Big-O: antal flops som funktion af $n$ (se [[Courses/Introduction to Numerical Algorithms/Begreber|Begreber: Big-O]]).
-- **Opgavetype** Udfør to Jacobi-/Gauss-Seidel-skridt og vurder konvergens.
-
-**Ressourcer:**
-- Chasnov: [Jacobi, Gauss-Seidel and SOR Methods](https://www.youtube.com/watch?v=QpzOttega9s). Oscar Veliz: [Fixed Point Iteration](https://www.youtube.com/watch?v=OLqdJMjzib8) som forbindelse.
+- **Def.** Følsomhedsanalyse: undersøg hvor meget løsningen ændres, når en parameter eller en inddata ændres lidt. Relativ kondition af en funktion: $\kappa_f(x)=\left|\frac{x f'(x)}{f(x)}\right|$, så $\frac{|\Delta f|}{|f|}\approx\kappa_f(x)\frac{|\Delta x|}{|x|}$.
+- **Metode** Perturbér inddata, fx $b\to b+\delta b$ i $Ax=b$, og sammenlign den relative ændring i $x$ med grænsen $\frac{\|\delta x\|}{\|x\|}\le\kappa(A)\frac{\|\delta b\|}{\|b\|}$.
+- **Def.** Effektivitet måles i antal flops som funktion af $n$ (Big-O, se [[Courses/Introduction to Numerical Algorithms/Begreber|Begreber: Big-O]]); nøjagtighed måles i fejlens orden $O(h^p)$. Metoder sammenlignes på begge.
+- **Opgavetype** Sammenlign to metoder til samme problem med hensyn til flops og opnået fejl.
 
 **Mastery-checklist 4**
 
@@ -244,22 +243,6 @@ Forudsætter [[Courses/Differential Equations and Infinite Series/Speedrun Map|O
 - Chasnov: [Runge Kutta Methods](https://www.youtube.com/watch?v=C4UymmEi3Kw), [Second-order Runge Kutta methods](https://www.youtube.com/watch?v=wIiCaSzMJFw), [Higher-order ODEs and Systems](https://www.youtube.com/watch?v=wu1sS1g5ivs), [Adaptive Runge-Kutta Methods](https://www.youtube.com/watch?v=6bCBXvsD7gw).
 
 **Mastery-checklist 8**
-
----
-
-## 9. Egenværdiproblemer (potensmetoden)
-
-Forudsætter [[Courses/Matematik 1A/Speedrun Map|Mat 1A emne 8]].
-
-### 9.1 Potensmetoden
-
-- **Metode** Iteration $x_{k+1}=Ax_k/\|Ax_k\|$ konvergerer mod egenvektor for største egenværdi; konvergens $\sim|\lambda_2/\lambda_1|^k$.
-- **Opgavetype** Udfør 3 iterationer og estimér dominerende egenværdi med Rayleigh-kvotient.
-
-**Ressourcer:**
-- Chasnov: [Eigenvalue Power Method](https://www.youtube.com/watch?v=_PDyi5BVY-E), [(Example)](https://www.youtube.com/watch?v=nKd0lu3yThg).
-
-**Mastery-checklist 9**
 
 ---
 
