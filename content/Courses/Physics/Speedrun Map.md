@@ -12,6 +12,8 @@ tags:
 
 # Speedrun Map: Physics
 
+Kursus 10060 Fysik (Polyteknisk grundlag), 10 ECTS. Kursusindholdet i kursusbasen: bevægelse i 1, 2 og 3 dimensioner, Newtons love, arbejde og kinetisk energi, potentiel energi og energibevarelse, impuls og stød, stive legemers rotation og bevægelse, gravitation, temperatur og varme, stoffers termiske egenskaber, termodynamikkens første og anden hovedsætning, elektromagnetisme og eksperimenter. Lærebog: OpenStax University Physics, bind 1 og 2.
+
 Rækkefølge gennem introfysik: vektorer og kinematik først, så Newtons love, og derefter de to bevarelsesgenveje (energi og impuls), der løser de fleste opgaver uden at gå via kræfter. Rotation, svingninger og de øvrige emner bygger ovenpå.
 
 Se også [[Courses/Physics/Begreber|Begreber]], [[Flashcards/Physics Flashcards|flashcards]] og [[Self-Tests/Physics Test|selvtesten]].
@@ -33,6 +35,7 @@ Se også [[Courses/Physics/Begreber|Begreber]], [[Flashcards/Physics Flashcards|
 | 9 | Fluider |
 | 10 | Termodynamik |
 | 11 | Elektricitet og magnetisme |
+| 12 | Eksperimenter, usikkerhed og fejlophobning |
 
 ## Lærebog
 Referencebog: gratis [OpenStax University Physics Vol. 1](https://openstax.org/books/university-physics-volume-1/pages/1-introduction) og [Vol. 2](https://openstax.org/books/university-physics-volume-2/pages/1-introduction); kapitelnumre er derfra.
@@ -299,6 +302,18 @@ Supplement: [Khan Academy Physics](https://www.khanacademy.org/science/physics),
 - [OpenStax Vol. 2 kap. 2 (Kinetic Theory of Gases)](https://openstax.org/books/university-physics-volume-2/pages/2-introduction)
 - [OpenStax Vol. 2 kap. 3 (First Law)](https://openstax.org/books/university-physics-volume-2/pages/3-introduction)
 
+### Varme, termiske egenskaber og processer
+
+**Skal kunne:**
+- **Varmekapacitet** Q = mcΔT og **latent varme** Q = mL ved faseovergange; termisk udvidelse ΔL = αL₀ΔT
+- **Arbejde udført af en gas** W = ∫P dV (arealet under kurven i et PV-diagram)
+- **Isokor** (W = 0), **isobar** (W = PΔV), **isoterm** (W = nRT ln(V₂/V₁)) og **adiabatisk** proces (Q = 0, PV^γ konstant)
+- **Kredsprocesser**: ΔU = 0 over en hel kreds, nettoarbejdet er arealet omsluttet af kredsen; virkningsgrad e = W/Q_H, Carnot e = 1 − T_C/T_H
+
+**Ressourcer:**
+- [OpenStax Vol. 2 kap. 1 (Temperature and Heat)](https://openstax.org/books/university-physics-volume-2/pages/1-introduction)
+- [OpenStax Vol. 2 kap. 4 (The Second Law of Thermodynamics)](https://openstax.org/books/university-physics-volume-2/pages/4-introduction)
+
 ## 11. Elektricitet og magnetisme
 
 ### Elektrostatik og potentiale
@@ -315,18 +330,33 @@ Supplement: [Khan Academy Physics](https://www.khanacademy.org/science/physics),
 - [OpenStax Vol. 2 kap. 5 (Electric Charges and Fields)](https://openstax.org/books/university-physics-volume-2/pages/5-introduction)
 - [OpenStax Vol. 2 kap. 7 (Electric Potential)](https://openstax.org/books/university-physics-volume-2/pages/7-introduction)
 
-### Kredsløb og magnetisme
+### Magnetfelt, Lorentzkraft og induktion
 
 **Skal kunne:**
-- **Ohms lov** V = IR, effekt P = IV
-- Serie/parallel; Kirchhoffs love
-- **Magnetisk kraft** F = qv×B, Biot-Savart (overblik)
+- **Lorentzkraften** F = q(E + v×B); kraft på en strømførende leder F = IL×B
+- Ladning i homogent magnetfelt: cirkelbane med radius r = mv/(|q|B)
+- **Magnetisk flux** Φ_B = ∫B·dA
+- **Faradays induktionslov** ε = −N dΦ_B/dt og **Lenz' lov** (den inducerede strøm modvirker fluxændringen); bevægelsesinduceret emf ε = BLv
+- **Ohms lov** V = IR og effekt P = IV ved energiomsætning mellem elektriske og mekaniske systemer
 
 **Ressourcer:**
 - [Flipping Physics: modstand og Ohms lov](https://www.youtube.com/watch?v=HKPMK4nuCLA)
 - [Flipping Physics: elektricitet review](https://www.youtube.com/watch?v=tJDb5wP2vAM)
 - [Flipping Physics: magnetfelter og kræfter](https://www.youtube.com/watch?v=URPKNQ69XdA)
 - [Professor Dave Explains: magneter og magnetfelter](https://www.youtube.com/watch?v=IgtIdttfGVw)
+- [OpenStax Vol. 2 kap. 11 (Magnetic Forces and Fields)](https://openstax.org/books/university-physics-volume-2/pages/11-introduction)
+- [OpenStax Vol. 2 kap. 13 (Electromagnetic Induction)](https://openstax.org/books/university-physics-volume-2/pages/13-introduction)
+
+## 12. Eksperimenter, usikkerhed og fejlophobning
+
+### Måleusikkerhed og fejlophobning
+
+**Skal kunne:**
+- **Usikkerhed** på en måling: middelværdi x̄ og standardafvigelse s; usikkerhed på middelværdien s/√N
+- **Fejlophobning** for f(x, y) med uafhængige usikkerheder: σ_f = √((∂f/∂x)²σ_x² + (∂f/∂y)²σ_y²)
+- Specialtilfælde: for f = x ± y lægges absolutte usikkerheder sammen i kvadrat; for f = xy eller x/y lægges relative usikkerheder sammen i kvadrat
+- **Datafit** af en model til målinger og sammenligning med teori; korte, præcise journaler
+- Databehandling i Python: import, plot, fit og numerisk løsning af differentialligninger
 
 ## Links
 - [[Physics]]
