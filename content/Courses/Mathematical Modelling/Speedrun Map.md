@@ -11,6 +11,8 @@ tags:
 
 # Speedrun Map: Mathematical Modelling
 
+Kursus 02526 Matematisk modellering, 5 ECTS, januar. Kurset er casebaseret; metoderne ligger typisk inden for diskret matematik, billedanalyse, differentialligninger, materialelære, operationsanalyse og scientific computing.
+
 Emnerne står i den rækkefølge, der bærer mest først. Se [[Mathematical Modelling|kursusforsiden]], [[Courses/Mathematical Modelling/Begreber|Begreber]] og [[Self-Tests/Mathematical Modelling Test|selvtesten]].
 
 Begreber nævner: model, antagelse, variabel og parameter, dimensionsanalyse, differentialligningsmodeller, diskrete modeller, optimeringsmodeller, validering og sensitivitetsanalyse. Rækkefølgen og underemnerne nedenfor følger dem.
