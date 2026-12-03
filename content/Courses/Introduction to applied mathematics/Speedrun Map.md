@@ -14,7 +14,7 @@ tags:
 
 Emnerne står i den rækkefølge, der bygger bedst oven på hinanden. Faget er bestå/ikke-bestå (eksamen og rapporter), og vægten ligger på forståelse og rene beviser. Se [[Courses/Introduction to applied mathematics/Introduction to applied mathematics|kursusforsiden]].
 
-Emnerne bygger på [[Applied mathematics introduction lection 1|kursusstart-noten]], [[Lection 1 Introduction to applied mathematics|Lection 1]], [[Lection 2 continuation of proofs|Lection 2]], [[Lection 3 Operations research|Lection 3]], [[Proofs Part I]], [[Proofs Part II]], [[Courses/Introduction to applied mathematics/Proofs (Brander)/Problem Set 1|Problem Set 1]], [[Courses/Introduction to applied mathematics/Proofs (Brander)/Problem Set 2|Problem Set 2]] og [[Courses/Introduction to applied mathematics/Cheat Sheet|Cheat Sheet]]. Emne 4 til 8 følger de 7 projekttitler fra første forelæsning.
+Emnerne bygger på [[Applied mathematics introduction lection 1|kursusstart-noten]], [[Lection 1 Introduction to applied mathematics|Lection 1]], [[Lection 2 continuation of proofs|Lection 2]], [[Lection 3 Operations research|Lection 3]], [[Proofs Part I]], [[Proofs Part II]], [[Courses/Introduction to applied mathematics/Proofs (Brander)/Problem Set 1|Problem Set 1]], [[Courses/Introduction to applied mathematics/Proofs (Brander)/Problem Set 2|Problem Set 2]] og [[Courses/Introduction to applied mathematics/Cheat Sheet|Cheat Sheet]]. Emne 4 til 9 følger kursets projekter i efteråret og januar (kursus 02525, 10 ECTS; projektindholdet varierer fra år til år ifølge kursusbasen).
 
 ★ = video fra kanalen [Computer Engineering Jitty](https://www.youtube.com/@compengineerjitty).
 
@@ -25,11 +25,12 @@ Emnerne bygger på [[Applied mathematics introduction lection 1|kursusstart-note
 | 1 | Bevisteknik (direkte, kontraposition, modstrid, modeksempel) |
 | 2 | Mængder, funktioner og tælleargumenter |
 | 3 | Induktion og stærk induktion |
-| 4 | Grænseværdidefinitionen (epsilon-delta) |
-| 5 | Operations Research: optimering og datafit |
-| 6 | Filtrering |
-| 7 | Fartpilot (styring og differentialligninger) |
+| 4 | Komplekse tal og grupper (bevisprojekt, del B) |
+| 5 | Operations Research: lineær og heltalsprogrammering |
+| 6 | Filtrering og billedanalyse |
+| 7 | Aktiv fartpilot (andenordens differentialligninger) |
 | 8 | Geometri |
+| 9 | Filmanbefaling (collaborative filtering) |
 
 ## 1. Bevisteknik
 
@@ -145,100 +146,86 @@ Emnerne bygger på [[Applied mathematics introduction lection 1|kursusstart-note
 
 ---
 
-## 4. Grænseværdidefinitionen, epsilon-delta
+## 4. Komplekse tal og grupper (bevisprojekt, del B)
 
-### 4.1 Hvad en grænseværdi er (ca. 1 t)
-- **Intuition:** $f(x)$ kommer vilkårligt tæt på $L$ når $x$ kommer tæt på $a$. Se [[Glossary#limit|Limit]].
-- **Ensidige grænser** og at $\lim$ findes kun hvis begge sider er ens.
-- **Kontinuitet** som $\lim_{x\to a}f(x)=f(a)$. Se [[Glossary#continuity|Kontinuitet]].
+### 4.1 De komplekse tal som $\mathbb{R}\times\mathbb{R}$ (ca. 1,5 t)
+- **Definition:** $\mathbb{C}:=\mathbb{R}\times\mathbb{R}$, skrevet $a+ib$, med $(a+ib)+(c+id)=(a+c)+i(b+d)$ og $(a+ib)(c+id)=(ac-bd)+i(ad+bc)$.
+- **Egenskaber:** multiplikation er associativ og kommutativ; $1=1+i\cdot0$ er det entydige multiplikative identitetselement.
+- **Invers:** for $z=x+iy\neq0$ er $z^{-1}=\frac{x}{x^2+y^2}-i\,\frac{y}{x^2+y^2}$, og den er entydig.
+- **Se også:** [[Courses/Introduction to applied mathematics/Uger/Uge 13 - Mathematical proofs (del B)|Uge 13]] og [[Proofs Part II]].
 
-**Ressourcer:** [★ Jitty: What is a Limit, Calc I Introduction](https://www.youtube.com/watch?v=Om_F2BArlA8) · [★ Jitty: A Complete Guide for One-Sided Limits](https://www.youtube.com/watch?v=blp35VtppIU) · [★ Jitty: What is the Definition of Continuity](https://www.youtube.com/watch?v=oX0ZkjDUDFA)
+### 4.2 Grupper (ca. 1 t)
+- **Gruppe:** en mængde $G$ med en binær operation $\ast$ der er associativ, har et neutralt element $e$ ($e\ast x=x\ast e=x$), og hvor hvert $x$ har en invers $x^{-1}$ ($x\ast x^{-1}=x^{-1}\ast x=e$).
+- **Eksempler:** $(\mathbb{C}\setminus\{0\},\cdot)$; bijektive afbildninger $\mathbb{R}\to\mathbb{R}$ med sammensætning. Injektive afbildninger med sammensætning er ikke en gruppe (ikke-surjektive afbildninger har ingen invers).
 
-### 4.2 Epsilon-delta-beviser (ca. 3 t)
-- **Definitionen:** for ethvert $\varepsilon>0$ findes $\delta>0$ så $0<|x-a|<\delta\Rightarrow|f(x)-L|<\varepsilon$.
-- **Scratch-metoden:** arbejd baglæns fra $|f(x)-L|<\varepsilon$ for at finde $\delta$ udtrykt ved $\varepsilon$.
-- **Typiske opgaver:** lineær ($3x+5$), $x^2$ ved at begrænse $\delta\le1$, og et produkt af grænser.
-- **Skriv-opsætning:** "lad $\varepsilon>0$, vælg $\delta=\dots$, så gælder ..." og afslut med at tjekke ulighedskæden.
-
-**Ressourcer:** [blackpenredpen: epsilon-delta definition ultimate introduction](https://www.youtube.com/watch?v=DdtEQk_DHQs) · [Dr Peyam: Epsilon delta limit, Example 1](https://www.youtube.com/watch?v=MaPkBZMkR1U) · [Paul's Online Notes: The Definition of the Limit](https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfLimit.aspx)
-
-### Mastery checklist: epsilon-delta
+### Mastery checklist: komplekse tal og grupper
 
 ---
 
-## 5. Operations Research: optimering og datafit
+## 5. Operations Research: lineær og heltalsprogrammering
 
 ### 5.1 Lineær programmering (ca. 2 t)
-- **Model:** maksimer/minimer lineær målfunktion under lineære uligheder.
-- **Grafisk metode:** tegn det tilladte område; optimum ligger i et hjørne.
-- **Simplex-ideen:** gå hjørne for hjørne til målfunktionen ikke kan forbedres; slackvariable.
-- **Typisk opgave:** opstil modellen ud fra en tekstopgave og løs grafisk.
+- **Model:** maksimer eller minimer $\sum_j c_jx_j$ under $\sum_j A_{ij}x_j\le b_i$ for alle $i$ og $x_j\ge0$.
+- **Opstilling:** beslutningsvariable, målfunktion og begrænsninger ud fra en tekstopgave.
+- **Grafisk metode** (to variable): optimum ligger i et hjørne af det tilladte område; **simplex** går fra hjørne til hjørne.
+- **Løsning i Python** med PuLP.
 
-**Ressourcer:** [The Organic Chemistry Tutor: Linear Programming](https://www.youtube.com/watch?v=Bzzqx1F23a8) · [StatQuest: Optimization with Linear Programming (and the Simplex Algorithm)](https://www.youtube.com/watch?v=h5o1n1QMcmM) · [MIT OCW: Linear Programming, LP, reductions, Simplex](https://www.youtube.com/watch?v=WwMz2fJwUCg)
+**Ressourcer:** [The Organic Chemistry Tutor: Linear Programming](https://www.youtube.com/watch?v=Bzzqx1F23a8) · [StatQuest: Optimization with Linear Programming (and the Simplex Algorithm)](https://www.youtube.com/watch?v=h5o1n1QMcmM)
 
-### 5.2 Data-fitting og mindste kvadrater (ca. 1,5 t)
-- **Idé:** vælg parametre der minimerer summen af kvadrerede residualer.
-- **Residualer og fejl:** forskellen mellem data og model.
-- **Typisk opgave:** tilpas en ret linje eller en simpel model til målinger.
+### 5.2 Heltalsprogrammering og binære variable (ca. 2 t)
+- **Heltalskrav:** $x_j\in\mathbb{N}_0$; binære variable $y\in\{0,1\}$ for ja/nej-beslutninger.
+- **Logiske betingelser:** "højst én af to" $x_1+x_2\le1$, "kun hvis" $x_1\le x_2$, "begge eller ingen" $x_1=x_2$.
+- **Fast omkostning:** $x\le My$ kobler en mængde $x$ til om en aktivitet $y$ er valgt.
+- **Klassiske modeller:** rygsækproblemet (knapsack) og tildelingsproblemet (assignment).
 
-**Ressourcer:** [StatQuest: The Main Ideas of Fitting a Line to Data (Least Squares)](https://www.youtube.com/watch?v=PaFPbb66DxQ) · [Khan Academy: Introduction to residuals and least squares regression](https://www.youtube.com/watch?v=yMgFHbjbAW8) · [Jason Bramburger: Fitting Data to Linear Models](https://www.youtube.com/watch?v=JlDCfTGkJZc)
-
-### 5.3 Monte Carlo-simulation (ca. 1 t)
-- **Idé:** estimer ved at trække mange tilfældige stikprøver.
-- **Klassiker:** estimer $\pi$ med tilfældige punkter i en firkant.
-- **Fejl falder** som $1/\sqrt N$; flere kørsler giver mere præcist, men langsomt.
-
-**Ressourcer:** [MIT OCW: Monte Carlo Simulation](https://www.youtube.com/watch?v=OgO1gpXSUzU) · [MarbleScience: Monte Carlo Simulation](https://www.youtube.com/watch?v=7ESK5SaP-bc)
-
-### 5.4 Overfitting (ca. 0,5 t)
-- **Problem:** en model der rammer træningsdata perfekt men fejler på nye data.
-- **Modgift:** hold testdata ude, hold modellen simpel, valider.
-
-**Ressourcer:** [IBM Technology: Overfitting, Underfitting, and Bad Data](https://www.youtube.com/watch?v=0RT2Q0qwXSA)
+### 5.3 Løsningsmetoder: branch and bound og heuristikker (ca. 1,5 t)
+- **LP-relaksation:** fjern heltalskravene; for et maksimeringsproblem er $\mathrm{Opt(LP)}\ge\mathrm{Opt(MIP)}$, så relaksationen giver en øvre grænse.
+- **Branch and bound:** del op på en ikke-heltallig variabel og skær grene væk, hvis grænsen er dårligere end bedste kendte heltalsløsning.
+- **Handelsrejsendes problem (TSP):** korteste rundtur gennem alle byer; grådig konstruktion og lokalsøgning (byt to kanter) giver gode, men ikke garanteret optimale løsninger.
 
 ### Mastery checklist: Operations Research
 
 ---
 
-## 6. Filtrering
+## 6. Filtrering og billedanalyse
 
-### 6.1 Glidende gennemsnit (ca. 1 t)
-- **Idé:** erstat hver værdi med gennemsnittet af et vindue; dæmper støj.
-- **Afvejning:** større vindue giver glattere kurve men mere forsinkelse.
-- **Kant-problemet** ved starten og slutningen af data.
-
-**Ressourcer:** [Numeryst: Moving Average Filter Explained](https://www.youtube.com/watch?v=Mzg3ya3LZnc) · [MATLAB: Signal Smoothing](https://www.youtube.com/watch?v=W6lCo2gSDdA)
-
-### 6.2 Foldning (konvolution) (ca. 1 t)
-- **Idé:** glidende gennemsnit er en foldning med en kerne.
-- **Vægtet filter:** kernen bestemmer hvad der dæmpes.
+### 6.1 Signaler, foldning og mean-filter (ca. 1,5 t)
+- **Signal:** målinger $y_i=f(x_i)+\varepsilon_i$; et billede er en matrix af pixelværdier.
+- **Foldning:** vend kernen $h$, gang elementvis med signalet og summer; kernen $(\tfrac13,\tfrac13,\tfrac13)$ giver lokalt gennemsnit.
+- **Mean-filter** med radius $K$: $\hat p_{i,j}=\frac{1}{(2K+1)^2}\sum_{k=i-K}^{i+K}\sum_{l=j-K}^{j+K}p_{k,l}$.
 
 **Ressourcer:** [3Blue1Brown: But what is a convolution?](https://www.youtube.com/watch?v=KuXjwB4LzSA)
 
-### 6.3 Kalman-filter, intuition (ca. 1 t)
-- **Idé:** vægt model og måling efter hvor meget du stoler på dem.
-- **Brug:** fusionér støjfyldte målinger med en forudsigelse.
+### 6.2 Kantdetektion (ca. 1 t)
+- **Diskret afledt:** $f(x+1)-f(x)$, dvs. foldning med kernen $[-1,1]$.
+- **Gradient:** $\nabla f=(D_x,D_y)$ og størrelsen $\|\nabla f\|=\sqrt{D_x^2+D_y^2}$, der er stor ved kanter.
 
-**Ressourcer:** [Visually Explained: Kalman Filters](https://www.youtube.com/watch?v=IFeCIbljreY) · [Steve Brunton: The Kalman Filter](https://www.youtube.com/watch?v=s_9InuQAx-g)
+### 6.3 Medianfilter, randbetingelser og segmentering (ca. 1,5 t)
+- **Medianfilter:** erstat pixlen med medianen af vinduet; robust over for enkeltstående støjpixels og ikke en foldning (medianen er ikke lineær).
+- **Randbetingelser:** zero padding, replikation af randværdier eller spejling.
+- **Segmentering ved tærskel:** vælg tærskelværdier $\tau$ ud fra histogrammet over pixelværdier; filtrering før segmentering gør histogrammets toppe smallere.
 
 ### Mastery checklist: filtrering
 
 ---
 
-## 7. Fartpilot
+## 7. Aktiv fartpilot (andenordens differentialligninger)
 
-### 7.1 Modelleringen som differentialligning (ca. 1,5 t)
-- **Fartens ændring:** $m\,v'=F_{\text{motor}}-F_{\text{modstand}}$.
-- **Løsning:** separable og lineære 1. ordens ligninger; startbetingelser.
-- **Numerisk:** Eulers metode når der ikke er formel.
+### 7.1 Første- og andenordens lineære differentialligninger (ca. 2 t)
+- **Førsteorden:** $x'+p(t)x=q(t)$ har løsningerne $x(t)=e^{-P(t)}\left(\int e^{P(t)}q(t)\,dt+k\right)$, hvor $P'=p$.
+- **Andenorden:** $x''+bx'+cx=0$ med karakteristisk polynomium $z^2+bz+c$ og rødder $\lambda_1,\lambda_2$:
+  - to forskellige reelle rødder: $x=k_1e^{\lambda_1t}+k_2e^{\lambda_2t}$
+  - dobbeltrod $\lambda$: $x=(k_1t+k_2)e^{\lambda t}$
+  - komplekse rødder $\alpha\pm i\beta$: $x=e^{\alpha t}(k_1\cos\beta t+k_2\sin\beta t)$
+- **Stabilitet:** alle løsninger går mod 0 netop når $\mathrm{Re}\,\lambda_j<0$ for begge rødder.
+- **Dæmpning** ($c>0$): overdæmpet for $b>2\sqrt c$, kritisk dæmpet for $b=2\sqrt c$, underdæmpet for $0<b<2\sqrt c$.
 
-**Ressourcer:** [★ Jitty: What Even is the Solution to a Differential Equation?](https://www.youtube.com/watch?v=HS77_niA_Q4) · [★ Jitty: Introduction to Separable Differential Equations](https://www.youtube.com/watch?v=O_fexkwNOU8) · [★ Jitty: Integrating Factor Technique](https://www.youtube.com/watch?v=33u1lnIcabM) · [blackpenredpen: Euler's Method](https://www.youtube.com/watch?v=Pm_JWX6DI1I)
+**Ressourcer:** [Paul's Online Notes: Second Order DE](https://tutorial.math.lamar.edu/Classes/DE/IntroSecondOrder.aspx)
 
-### 7.2 Regulering (PID) (ca. 1,5 t)
-- **Idé:** fejl = ønsket fart minus målt fart; gas justeres efter fejlen.
-- **P, I, D:** proportionalt, integrerende og differentierende led.
-
-**Ressourcer:** [Brian Douglas: PID Control, a brief introduction](https://www.youtube.com/watch?v=UR0hOmjaHp0) · [MATLAB: What Is PID Control?](https://www.youtube.com/watch?v=wkfEZmsQqiA)
+### 7.2 Controller og simulering (ca. 1,5 t)
+- **Controller:** ønsket acceleration ud fra afstand og relativ fart, fx $a=c\,(d-d_{\text{sik}})$ plus et led i $v_{\text{rel}}$, begrænset af bilens fysiske grænser.
+- **Simulering med Eulers metode:** $s\leftarrow s+\Delta t\,v$, $v\leftarrow v+\Delta t\,a$ i hvert tidsskridt.
+- **Afrapportering:** poster med plots af afstand og acceleration.
 
 ### Mastery checklist: fartpilot
 
@@ -254,6 +241,18 @@ Emnerne bygger på [[Applied mathematics introduction lection 1|kursusstart-note
 **Ressourcer:** [3Blue1Brown: Vectors](https://www.youtube.com/watch?v=fNk_zzaMoSs) · [3Blue1Brown: Dot products and duality](https://www.youtube.com/watch?v=LyGKycYT2v0) · [3Blue1Brown: Cross products](https://www.youtube.com/watch?v=eu6i7WJeinw)
 
 ### Mastery checklist: geometri
+
+---
+
+## 9. Filmanbefaling (collaborative filtering)
+
+### 9.1 Similaritet og nærmeste naboer (ca. 2 t)
+- **Ratingmatrix** $\mathbf R$ ($N$ brugere gange $M$ film); manglende ratings gemmes som manglende værdier, ikke som 0.
+- **Similaritetsmål:** $S=\frac{1}{1+D}$ med euklidisk eller Manhattan-afstand $D$, eller Pearson-korrelation $S(a,b)=\frac{\operatorname{Cov}(\mathbf R_a,\mathbf R_b)}{\sigma_{\mathbf R_a}\sigma_{\mathbf R_b}}\in[-1,1]$.
+- **User-based filtering:** forudsig bruger $a$'s rating af en film ud fra de $k$ mest lignende brugere (KNN), som simpelt gennemsnit, similaritetsvægtet gennemsnit eller vægtet og korrigeret for hver brugers gennemsnit $\bar R$.
+- **Se også:** [[Courses/Introduction to applied mathematics/Filmanbefaling/Teori - collaborative filtering|Teori, collaborative filtering]].
+
+### Mastery checklist: filmanbefaling
 
 ---
 
