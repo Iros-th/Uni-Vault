@@ -8,7 +8,7 @@ tags:
 
 # Sandsynlighedsregning (02405)
 
-Kursus 02405 Sandsynlighedsregning (Probability theory), efterår 2026, 5 ECTS. Ugenoterne bygger på den offentlige kursusside og kursusbasen.
+Kursus 02405 Sandsynlighedsregning (Probability theory), efterår 2026, 5 ECTS.
 
 ## Overview
 

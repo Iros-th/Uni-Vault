@@ -68,11 +68,10 @@ Læringsmål fra kursusbeskrivelsen og hvor de dækkes (uge = modul):
 
 Afgrænsning:
 
-- Modeldiagrammer markeret "supplerende illustration" (kompileringskæde, cachehierarki, roofline, vtable, HPC-stak m.fl.) er ikke fra slides. Roofline (uge 8), vtable (uge 12) og HPC-stakken (uge 13) er ikke pensum.
-- Uge 12 og 13 (C++) bygger på opgavearkene og de angivne sider i "Beginning C++"; slides er ikke tilgængelige i DTU Learn.
+- Roofline (uge 8), vtable (uge 12) og HPC-stakken (uge 13) er ikke pensum.
+- Uge 12 og 13 (C++) bygger på opgavearkene og de angivne sider i "Beginning C++".
 
 ## Om kilderne
 
 Noterne bygger på modulernes opgaveark (`moduleNN.pdf`), forelæsningsslides (`slides01.pdf` til `slides10.pdf`, Bernd Dammanns `UnixIntroSlides.pdf` og `slides09.pdf`), løsningsarkene (`sols_module01.pdf` til `sols_module08.pdf`, `solutions09.pdf`), øvelseshæfterne (`UnixIntroLabs.pdf`, `macOS_OpenMP_Compiler.pdf`), filerne i `module07.tar`, `module08.tar`, `msptools_demo.tar` og `exercises09.zip`, kursets meddelelser og modultabellen på kursusforsiden.
 
-Ikke tilgængeligt i DTU Learn: slides og løsninger til modul 11, 12 og 13, løsninger til Autolab-opgaverne, lærebogen og lecture notes. Quizzer og Autolab-opgaver er ikke gengivet; afleveringsopgaven er bedømt aflevering. Løsningsidéerne under hver opgave er korte resuméer af løsningsarkene, ikke fuld kode.

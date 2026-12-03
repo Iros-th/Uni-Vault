@@ -103,7 +103,6 @@ Løsninger til de skriftlige hjemmeopgaver og miniprojekt 1 står på [[Courses/
 ## Links
 
 - [[Differential Equations and Infinite Series]]
-- [[Courses/Differential Equations and Infinite Series/Pensum|Pensum]]
 - [[Courses/Differential Equations and Infinite Series/Begreber|Begreber]]
 - [[Courses/Differential Equations and Infinite Series/Past Exams|Gamle eksamenssæt]]
 - [[Courses/Differential Equations and Infinite Series/Speedrun Map|Speedrun Map]]

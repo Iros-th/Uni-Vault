@@ -200,10 +200,6 @@ Vi kræver $\frac{5}{2N^2} \leq 10^{-2}$, dvs. $N^2 \geq 250$, dvs. $N \geq 15.8
 
 **5. Er $f$ kontinuert på $\mathbb R$? Ja.** Lad $t_0 \in \mathbb R$ og vælg $a > |t_0|$. Leddene $\frac{t\cos(nt)}{n^3}$ er kontinuerte, og ifølge 1. har rækken en konvergent majorant på $[-a, a]$. Så er sumfunktionen kontinuert på $[-a,a]$ (sætning 5.35 i kursets udgave), specielt i $t_0$, som ligger i det indre af intervallet. Da $t_0$ var vilkårlig, er $f$ kontinuert på hele $\mathbb R$. Bemærk at kontinuitet er en lokal egenskab, så vi behøver ikke en majorant på hele $\mathbb R$.
 
-## Miniprojekt 2
-
-Løsningen tilføjes efter afleveringsfristen.
-
 ## Links
 
 - [[Courses/Differential Equations and Infinite Series/Uger/Oversigt|Ugeoversigt 01025]]

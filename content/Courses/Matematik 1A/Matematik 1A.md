@@ -23,12 +23,6 @@ Kursus 01001 Matematik 1a (Polyteknisk grundlag), 10 ECTS.
 
 - [[Courses/Matematik 1A/Uger/Oversigt|Ugenoter uge 1 til 13 (fra kursussiden mat1a.compute.dtu.dk)]]
 
-## Lektioner
-
-Nummererede skabeloner, klar til at fylde ud efter hver forelæsning.
-
-- [[Courses/Matematik 1A/Lektioner/index|Alle lektioner (1 til 13)]]
-
 ## Afleveringer
 
 - [[Courses/Matematik 1A/Aflevering 1|Aflevering 1 (Hjemmeopgave 1)]]
@@ -40,15 +34,6 @@ Nummererede skabeloner, klar til at fylde ud efter hver forelæsning.
 
 ## Fagets struktur
 
-- [[Courses/Matematik 1A/Pensum|Pensum]]: syllabus og læseplan
 - [[Courses/Matematik 1A/Begreber|Begreber]]: fagets nøgleord samlet
 - [[Reference/Formelsamling/Oversigt|Formelsamlingen]]
 - [[Reference/Matematik/Talmaengder|Talmængder]]
-
-## Key concepts
-
--
-
-## Questions
-
--

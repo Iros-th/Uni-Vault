@@ -31,15 +31,8 @@ Emnenoter efter en generel indføring i Python (følger ikke kursets ugeopdeling
 
 - [[Courses/Programming/Uger/Oversigt|Ugenoter uge 1 til 13 (fra kursussiden programmering.compute.dtu.dk)]]
 
-## Lektioner
-
-Nummererede skabeloner, klar til at fylde ud efter hver forelæsning.
-
-- [[Courses/Programming/Lektioner/index|Alle lektioner (1 til 13)]]
-
 ## Fagets struktur
 
-- [[Courses/Programming/Pensum|Pensum]]: syllabus og læseplan
 - [[Courses/Programming/Begreber|Begreber]]: fagets nøgleord samlet
 - [[Reference/Programmering/Programmerings begreber|Programmerings begreber]]: referenceforklaringer
 - [[Reference/Programmering/Alle datatyper|Alle datatyper]]
@@ -56,7 +49,3 @@ Alt til dette fag samlet ét sted.
 - [[Flashcards/Programming Flashcards|Flashcards]]: hurtig selvtest, klik for at vende kortet
 - [[Self-Tests/Programming Test|Self-test]]: små prøver med skjulte svar
 - [[Courses/Programming/Past Exams|Past exams]]: oversigt over tidligere eksamenssæt
-
-## Key concepts
-
-## Questions

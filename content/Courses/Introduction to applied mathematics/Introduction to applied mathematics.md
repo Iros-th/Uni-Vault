@@ -36,15 +36,8 @@ Kursus 02525 Introduction to Applied Mathematics (Introduktion til anvendt matem
 - [[Problem Set 1]]
 - [[Problem Set 2]]
 
-## Lectures (templates)
-
-Numbered templates, ready to fill in after each lecture.
-
-- [[Courses/Introduction to applied mathematics/Lektioner/index|All lectures (1 to 13)]]
-
 ## Course structure
 
-- [[Courses/Introduction to applied mathematics/Pensum|Syllabus]]: reading plan and exam format
 - [[Courses/Introduction to applied mathematics/Begreber|Terms]]: key terms for the course
 - [[Reference/Matematik/Matematiske begreber|Maths terms]]
 - [[Reference/Matematik/Talmaengder|Number sets]]
@@ -58,12 +51,4 @@ Everything for this course in one place.
 - [[Courses/Introduction to applied mathematics/Cheat Sheet|Cheat sheet]]: proof methods and key facts at a glance
 - [[Flashcards/Proofs Flashcards|Flashcards]]: quick self-quiz, click to flip
 - [[Self-Tests/Proofs Test|Self-test]]: short quizzes with hidden answers
-- [[Courses/Introduction to applied mathematics/Past Exams|Past exams]]: old sets, added over time
-
-## Key concepts
-
--
-
-## Questions
-
--
+- [[Courses/Introduction to applied mathematics/Past Exams|Past exams]]: previous exam sets

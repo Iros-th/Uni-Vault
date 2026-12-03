@@ -39,8 +39,6 @@ Komplet studiesamling for DTU-kurset *01025 Differentialligninger og uendelige r
 
 ## Referencer og formler
 
-- [[Courses/Differential Equations and Infinite Series/Pensum|Pensum og kursusplan]]
 - [[Courses/Differential Equations and Infinite Series/Begreber|Begrebsliste]]
 - [[Reference/Formelsamling/Differentialligninger|Formelsamling: Differentialligninger]]
 - [[Reference/Formelsamling/Oversigt|Samlet formelsamling]]
-- [[Courses/Differential Equations and Infinite Series/Lektioner/index|Lektionsskabeloner]]

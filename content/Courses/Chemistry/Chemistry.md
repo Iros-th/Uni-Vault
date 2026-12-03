@@ -44,4 +44,3 @@ Studiesamling for kurset *26020 Chemistry (Polytechnical Foundation)* (dansk tit
 - [[Reference/Kemi/Kemiske symboler og notation|Kemiske symboler og notation]]
 - [[Reference/Kemi/Funktionelle grupper|Funktionelle grupper]]
 - [[Reference/Kemi/Periodisk system|Periodisk system]]
-- [[Courses/Chemistry/Lektioner/index|Lektionsskabeloner (1 til 13)]]

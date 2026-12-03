@@ -11,7 +11,7 @@ tags:
 
 # Programming cheat sheet
 
-Alt det jeg hele tiden glemmer, samlet på én side. Python. Tænkt som et hurtigt opslag lige før en opgave eller en prøve, ikke som en lærebog. Vil du have det forklaret ordentligt, så følg linket til noten.
+Python-syntaks samlet på én side, til hurtigt opslag. Se de enkelte noter for forklaringer.
 
 ## Datatyper
 

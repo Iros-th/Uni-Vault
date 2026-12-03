@@ -34,5 +34,4 @@ Uge-for-uge dækning står i [[Courses/Chemistry/Uger/Oversigt|ugeoversigten]] (
 ## Links
 
 - [[Chemistry]]
-- [[Courses/Chemistry/Lektioner/index|Lektioner]]
 - [[Courses/Chemistry/Begreber|Begreber]]
