@@ -83,7 +83,7 @@ Grundlaget for hele den ene halvdel af faget; næsten hvert sæt har en karakter
 
 **Ressourcer:**
 - ★ [Separable DEs](https://www.youtube.com/watch?v=O_fexkwNOU8), ★ [Integrating Factor](https://www.youtube.com/watch?v=33u1lnIcabM), ★ [Exact DEs](https://www.youtube.com/watch?v=JrcxguPnS1Q), ★ [Slope fields](https://www.youtube.com/watch?v=Zd--UbuU1ok), ★ [Initial conditions](https://www.youtube.com/watch?v=RDDeaivON7E). 3Blue1Brown: [Differential equations, a tourist's guide](https://www.youtube.com/watch?v=p_di4Zn4wz4).
-- Paul's: [Linear](https://tutorial.math.lamar.edu/Classes/DE/Linear.aspx), [Separable](https://tutorial.math.lamar.edu/Classes/DE/Separable.aspx), [Exact](https://tutorial.math.lamar.edu/Classes/DE/Exact.aspx). Hanoi-PDF i Downloads, kap. 4 (Separable, Linear, Bernoulli).
+- Paul's: [Linear](https://tutorial.math.lamar.edu/Classes/DE/Linear.aspx), [Separable](https://tutorial.math.lamar.edu/Classes/DE/Separable.aspx), [Exact](https://tutorial.math.lamar.edu/Classes/DE/Exact.aspx).
 
 **Mastery-checklist 1**
 
