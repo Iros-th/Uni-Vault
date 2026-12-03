@@ -32,11 +32,11 @@ Noter, selv-test og eventuelle flashcards per fag:
 - **Applied Mathematics (02525)**: [[Courses/Introduction to applied mathematics/Introduction to applied mathematics|noter]], [[Self-Tests/Proofs Test|selv-test]], [[Flashcards/Proofs Flashcards|flashcards]], [[Courses/Introduction to applied mathematics/Past Exams|gamle eksamener]]
 - **Diskret matematik (01017)**: [[Courses/Diskret matematik/Diskret matematik|noter]], [[Self-Tests/Diskret matematik Test|selv-test]], [[Flashcards/Discrete Math Flashcards|flashcards]]
 - **Matematik 1A (01001)**: [[Courses/Matematik 1A/Matematik 1A|noter]], [[Self-Tests/Matematik 1A Test|selv-test]]
-- **Fysik**: [[Courses/Physics/Physics|noter]], [[Self-Tests/Physics Test|selv-test]], [[Flashcards/Physics Flashcards|flashcards]]
-- **Statistik**: [[Courses/Statistics/Statistics|noter]], [[Self-Tests/Statistics Test|selv-test]], [[Flashcards/Statistics Flashcards|flashcards]]
+- **Fysik (10060)**: [[Courses/Physics/Physics|noter]], [[Self-Tests/Physics Test|selv-test]], [[Flashcards/Physics Flashcards|flashcards]]
+- **Statistik (02402/02403)**: [[Courses/Statistics/Statistics|noter]], [[Self-Tests/Statistics Test|selv-test]], [[Flashcards/Statistics Flashcards|flashcards]]
 - **Sandsynlighedsregning (02405)**: [[Courses/Sandsynlighedsregning/Sandsynlighedsregning|noter]], [[Courses/Sandsynlighedsregning/Uger/Oversigt|ugeoversigt]]
-- **Numeriske algoritmer**: [[Courses/Introduction to Numerical Algorithms/Introduction to Numerical Algorithms|noter]], [[Self-Tests/Numerical Algorithms Test|selv-test]]
-- **Matematisk modellering**: [[Courses/Mathematical Modelling/Mathematical Modelling|noter]], [[Self-Tests/Mathematical Modelling Test|selv-test]]
+- **Numeriske algoritmer (02601)**: [[Courses/Introduction to Numerical Algorithms/Introduction to Numerical Algorithms|noter]], [[Self-Tests/Numerical Algorithms Test|selv-test]]
+- **Matematisk modellering (02526)**: [[Courses/Mathematical Modelling/Mathematical Modelling|noter]], [[Self-Tests/Mathematical Modelling Test|selv-test]]
 
 ## Gamle eksamenssæt
 
