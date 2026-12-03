@@ -18,7 +18,6 @@ Alt det man slår op i stedet for at læse fra ende til anden. Symboler, konstan
 - [[Reference/Matematik/Matematiske begreber|Matematiske begreber]]: korte forklaringer på de centrale ord.
 - [[Reference/Matematik/Talmaengder|Talmængder]]: N, Z, Q, R og C med egenskaber.
 - [[Reference/Matematik/Trigonometriske identiteter|Trigonometriske identiteter]]: de identiteter man glemmer til eksamen.
-- [[Reference/Matematik/LaTeX-makroer|LaTeX-makroer]]: de genveje der er sat op i dette arkiv.
 
 ## Kemi
 

@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Arithmetic and Geometric - Implicitly/Explicitly Defined Sequences - Convergence and Divergence
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=ZrwVIxnPp-8) (spil den med quiz i [[Quiz-afspilning#v-5a72775649786e50702d38|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=ZrwVIxnPp-8). Se videoen med quiz i [[Quiz-afspilning#v-5a72775649786e50702d38|Quiz-afspilning]].
 
 ## 0:00-2:00
 

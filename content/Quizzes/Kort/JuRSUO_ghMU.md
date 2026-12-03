@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Geometric Series Test for Convergence and Divergence
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=JuRSUO_ghMU) (spil den med quiz i [[Quiz-afspilning#v-4a755253554f5f67684d55|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=JuRSUO_ghMU). Se videoen med quiz i [[Quiz-afspilning#v-4a755253554f5f67684d55|Quiz-afspilning]].
 
 ## 0:00-2:00
 

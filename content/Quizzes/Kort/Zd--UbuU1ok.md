@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Introduction to Slope/Direction Fields - Differential Equations
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=Zd--UbuU1ok) (spil den med quiz i [[Quiz-afspilning#v-5a642d2d55627555316f6b|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=Zd--UbuU1ok). Se videoen med quiz i [[Quiz-afspilning#v-5a642d2d55627555316f6b|Quiz-afspilning]].
 
 ## 0:00-2:02
 

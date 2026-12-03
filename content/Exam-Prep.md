@@ -10,13 +10,7 @@ tags:
 
 # Eksamensforberedelse
 
-Et samlet sted at starte når eksamen nærmer sig. I stedet for at lede rundt i mapperne finder du her alle repetitionsværktøjerne per type og per fag.
-
-En simpel plan der virker:
-1. Læs oversigten og ugenoterne for dit fag.
-2. Speedrun begreberne og test din paratviden i [[Studie|Studie-træningsrummet]] (med Lær, Test og Genlær via spaced repetition).
-3. Tag en selv-test under realistiske tidsforhold som var det den rigtige eksamen.
-4. Regn de autentiske [[#Gamle eksamenssæt|gamle eksamenssæt]] igennem og sammenlign dine udregninger med de trinvise facitlister.
+Repetitionsmateriale samlet per type og per fag: selv-tests, flashcards, cheat sheets, formelsamling og gamle eksamenssæt.
 
 ## Værktøjer efter type
 
@@ -29,7 +23,7 @@ En simpel plan der virker:
 
 ## Repetition per fag
 
-For hvert fag ligger her noterne, selv-testen og eventuelle flashcards samlet:
+Noter, selv-test og eventuelle flashcards per fag:
 
 - **Differentialligninger og rækker (01025)**: [[Courses/Differential Equations and Infinite Series/Differential Equations and Infinite Series|noter]], [[Courses/Differential Equations and Infinite Series/Uger/Oversigt|ugeoversigt]], [[Self-Tests/Differential Equations Test|selv-test]], [[Flashcards/Differential Equations Flashcards|flashcards]], [[Courses/Differential Equations and Infinite Series/Past Exams|gamle eksamener]]
 - **Kemi (26020)**: [[Courses/Chemistry/Chemistry|noter]], [[Courses/Chemistry/Uger/Oversigt|ugeoversigt]], [[Self-Tests/Chemistry Test|selv-test]], [[Flashcards/Chemistry Flashcards|flashcards]], [[Courses/Chemistry/Past Exams|gamle eksamener]]
@@ -39,7 +33,8 @@ For hvert fag ligger her noterne, selv-testen og eventuelle flashcards samlet:
 - **Diskret matematik (01017)**: [[Courses/Diskret matematik/Diskret matematik|noter]], [[Self-Tests/Diskret matematik Test|selv-test]], [[Flashcards/Discrete Math Flashcards|flashcards]]
 - **Matematik 1A (01001)**: [[Courses/Matematik 1A/Matematik 1A|noter]], [[Self-Tests/Matematik 1A Test|selv-test]]
 - **Fysik**: [[Courses/Physics/Physics|noter]], [[Self-Tests/Physics Test|selv-test]], [[Flashcards/Physics Flashcards|flashcards]]
-- **Statistik (02405)**: [[Courses/Statistics/Statistics|noter]], [[Self-Tests/Statistics Test|selv-test]], [[Flashcards/Statistics Flashcards|flashcards]]
+- **Statistik**: [[Courses/Statistics/Statistics|noter]], [[Self-Tests/Statistics Test|selv-test]], [[Flashcards/Statistics Flashcards|flashcards]]
+- **Sandsynlighedsregning (02405)**: [[Courses/Sandsynlighedsregning/Sandsynlighedsregning|noter]], [[Courses/Sandsynlighedsregning/Uger/Oversigt|ugeoversigt]]
 - **Numeriske algoritmer**: [[Courses/Introduction to Numerical Algorithms/Introduction to Numerical Algorithms|noter]], [[Self-Tests/Numerical Algorithms Test|selv-test]]
 - **Matematisk modellering**: [[Courses/Mathematical Modelling/Mathematical Modelling|noter]], [[Self-Tests/Mathematical Modelling Test|selv-test]]
 
@@ -54,4 +49,3 @@ For hvert fag ligger her noterne, selv-testen og eventuelle flashcards samlet:
 
 - [[index|Forsiden]]
 - [[Study-Roadmap|Studieoversigt]]
-- [[how-to-use-this-vault|Vejledning til arkivet]]

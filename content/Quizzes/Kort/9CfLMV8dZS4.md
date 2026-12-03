@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Introduction to Taylor Series - Calculus 2
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=9CfLMV8dZS4) (spil den med quiz i [[Quiz-afspilning#v-3943664c4d5638645a5334|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=9CfLMV8dZS4). Se videoen med quiz i [[Quiz-afspilning#v-3943664c4d5638645a5334|Quiz-afspilning]].
 
 ## 0:00-2:00
 

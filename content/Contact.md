@@ -5,25 +5,9 @@ tags:
   - contact
 ---
 
-# Contact / leave me a message
+# Contact
 
-Have a question, spotted an error in a proof or a formula, or just want to say hi? Fill in the form below and it lands straight in my inbox. Leave your email and/or phone number so I can reply.
-
-> [!note] First message activates the form
-> The very first time someone submits this form, FormSubmit sends me a one-time confirmation email that I have to click. Until I do that, messages will not come through. After that single click it works for everyone, every time.
-
-<!--
-  OWNER NOTES (not shown to visitors):
-  - This is a static site, so it cannot send SMS on its own. Real SMS would need a
-    paid service (Twilio, MessageBird, etc.) plus a backend, which this GitHub Pages
-    site does not have. So we do NOT fake an SMS.
-  - Instead the form captures the visitor's own phone number and email, so you can
-    reply however you like. For instant notification on your phone, the Gmail app
-    push notification on Irosth00@gmail.com does the job for free.
-  - Endpoint: FormSubmit (https://formsubmit.co) mailing to Irosth00@gmail.com.
-  - _next currently points back to this Contact page; swap it for a dedicated
-    thank-you page later if you build one.
--->
+Questions, or an error spotted in a proof or a formula? Use the form below and leave an email address and/or phone number for a reply.
 
 <form
   action="https://formsubmit.co/Irosth00@gmail.com"
@@ -65,6 +49,6 @@ Have a question, spotted an error in a proof or a formula, or just want to say h
 
 ---
 
-Prefer plain email? Write to **[Irosth00@gmail.com](mailto:Irosth00@gmail.com)**.
+Email: **[Irosth00@gmail.com](mailto:Irosth00@gmail.com)**.
 
-Looking for something else? Head back to the [[index|home page]] or the [[how-to-use-this-vault|guide]].
+[[index|Home]]

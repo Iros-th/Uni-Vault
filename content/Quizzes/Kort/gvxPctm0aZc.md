@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: The Difference Between the Power Series and the Taylor Series
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=gvxPctm0aZc) (spil den med quiz i [[Quiz-afspilning#v-6776785063746d30615a63|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=gvxPctm0aZc). Se videoen med quiz i [[Quiz-afspilning#v-6776785063746d30615a63|Quiz-afspilning]].
 
 ## 0:00-2:02
 

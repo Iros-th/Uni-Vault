@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Integrating Factor Technique - Differential Equations
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=33u1lnIcabM) (spil den med quiz i [[Quiz-afspilning#v-333375316c6e496361624d|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=33u1lnIcabM). Se videoen med quiz i [[Quiz-afspilning#v-333375316c6e496361624d|Quiz-afspilning]].
 
 ## 0:00-2:00
 

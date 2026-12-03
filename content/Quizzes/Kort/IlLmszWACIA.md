@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: How to Solve Improper Integrals - Calculus 2
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=IlLmszWACIA) (spil den med quiz i [[Quiz-afspilning#v-496c4c6d737a5741434941|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=IlLmszWACIA). Se videoen med quiz i [[Quiz-afspilning#v-496c4c6d737a5741434941|Quiz-afspilning]].
 
 ## 0:00-2:02
 

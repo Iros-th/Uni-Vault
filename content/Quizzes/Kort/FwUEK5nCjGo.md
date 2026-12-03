@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: P-Series Test for Convergence and Divergence
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=FwUEK5nCjGo) (spil den med quiz i [[Quiz-afspilning#v-467755454b356e436a476f|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=FwUEK5nCjGo). Se videoen med quiz i [[Quiz-afspilning#v-467755454b356e436a476f|Quiz-afspilning]].
 
 ## 0:00-2:01
 

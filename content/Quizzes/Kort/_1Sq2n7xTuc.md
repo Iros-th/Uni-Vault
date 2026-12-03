@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Alternating Series Test for Convergence and Divergence
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=_1Sq2n7xTuc) (spil den med quiz i [[Quiz-afspilning#v-5f315371326e3778547563|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=_1Sq2n7xTuc). Se videoen med quiz i [[Quiz-afspilning#v-5f315371326e3778547563|Quiz-afspilning]].
 
 ## 0:00-2:03
 

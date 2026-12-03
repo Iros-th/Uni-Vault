@@ -42,13 +42,6 @@ Den fulde matematiske formelsamling ligger under opslagsværket og er delt op i 
 - [[Reference/Kemi/Kemiske konstanter|Kemiske konstanter]]: Avogadro, gaskonstanten, Faraday med symbol, værdi og enhed
 - [[Reference/Matematik/Matematiske symboler|Matematiske symboler]]: komplet tegnoversigt
 
-> [!todo] Din egen formelsamling
-> Vil du samle dine egne formelsamlinger fra PC'en her? Læg filerne (PDF, billede eller markdown) ind i mappen `content/Formelsamling/` og link dem herfra. Eksempel på syntaks:
-> - `[[Min formelsamling]]` linker til en markdown-fil du selv lægger i mappen
-> - `![[min-formelsamling.pdf]]` indlejrer en PDF direkte på siden
->
-> Jeg kunne ikke nå filerne på din computer herfra, så strukturen står klar til at du selv slipper dem ind.
-
 ## Links
 
 - [[index|Hjem]]

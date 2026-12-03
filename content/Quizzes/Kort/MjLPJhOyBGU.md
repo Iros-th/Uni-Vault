@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Intro to Differential Equations - ODE vs. PDE, Linear vs. Non-Linear DEs, Order of DE
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=MjLPJhOyBGU) (spil den med quiz i [[Quiz-afspilning#v-4d6a4c504a684f79424755|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=MjLPJhOyBGU). Se videoen med quiz i [[Quiz-afspilning#v-4d6a4c504a684f79424755|Quiz-afspilning]].
 
 ## 0:00-2:00
 

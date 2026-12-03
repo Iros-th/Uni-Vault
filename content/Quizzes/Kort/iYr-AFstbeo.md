@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Introduction to Homogeneous Constant Coefficient Differential Equations
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=iYr-AFstbeo) (spil den med quiz i [[Quiz-afspilning#v-6959722d4146737462656f|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=iYr-AFstbeo). Se videoen med quiz i [[Quiz-afspilning#v-6959722d4146737462656f|Quiz-afspilning]].
 
 ## 0:00-2:01
 

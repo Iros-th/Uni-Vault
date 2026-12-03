@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Absolute and Conditional Convergence - Calculus 2
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=sMnMTN_lEIY) (spil den med quiz i [[Quiz-afspilning#v-734d6e4d544e5f6c454959|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=sMnMTN_lEIY). Se videoen med quiz i [[Quiz-afspilning#v-734d6e4d544e5f6c454959|Quiz-afspilning]].
 
 ## 0:00-2:01
 

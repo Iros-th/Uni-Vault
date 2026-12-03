@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Maclaurin Series Identities - Calculus 2
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=6-RR7-m28pM) (spil den med quiz i [[Quiz-afspilning#v-362d5252372d6d3238704d|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=6-RR7-m28pM). Se videoen med quiz i [[Quiz-afspilning#v-362d5252372d6d3238704d|Quiz-afspilning]].
 
 ## 0:00-2:01
 

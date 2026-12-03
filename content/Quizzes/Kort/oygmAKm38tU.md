@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Power Series and Radius/Interval of Convergence - Calc 2
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=oygmAKm38tU) (spil den med quiz i [[Quiz-afspilning#v-6f79676d414b6d33387455|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=oygmAKm38tU). Se videoen med quiz i [[Quiz-afspilning#v-6f79676d414b6d33387455|Quiz-afspilning]].
 
 ## 0:00-2:02
 

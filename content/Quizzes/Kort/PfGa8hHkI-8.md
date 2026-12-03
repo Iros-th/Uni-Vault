@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Convergence Tests Review - Calc 2 - Div, P-Series, Comparison, Telescoping, Alternating, Ratio, Root
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=PfGa8hHkI-8) (spil den med quiz i [[Quiz-afspilning#v-506647613868486b492d38|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=PfGa8hHkI-8). Se videoen med quiz i [[Quiz-afspilning#v-506647613868486b492d38|Quiz-afspilning]].
 
 ## 0:00-2:01
 

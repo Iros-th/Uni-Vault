@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Telescoping Series Test
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=ZdTHqG2m-aE) (spil den med quiz i [[Quiz-afspilning#v-5a6454487147326d2d6145|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=ZdTHqG2m-aE). Se videoen med quiz i [[Quiz-afspilning#v-5a6454487147326d2d6145|Quiz-afspilning]].
 
 ## 0:00-2:04
 

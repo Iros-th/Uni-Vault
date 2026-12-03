@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Divergence Test for Series
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=rhVezcAXvdo) (spil den med quiz i [[Quiz-afspilning#v-726856657a63415876646f|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=rhVezcAXvdo). Se videoen med quiz i [[Quiz-afspilning#v-726856657a63415876646f|Quiz-afspilning]].
 
 ## 0:00-2:00
 

@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Introduction to Initial Conditions - Differential Equations
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=RDDeaivON7E) (spil den med quiz i [[Quiz-afspilning#v-524444656169764f4e3745|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=RDDeaivON7E). Se videoen med quiz i [[Quiz-afspilning#v-524444656169764f4e3745|Quiz-afspilning]].
 
 ## 0:00-2:01
 

@@ -11,13 +11,13 @@ tags:
 
 # Studie
 
-Et samlet træningsrum, der henter kortene direkte fra dine [[Flashcards/Flashcards|flashcards]] og [[Self-Tests/Self-Tests|selv-tests]]. Vælg et fag og en tilstand, og gå i gang. Alt kører lokalt i din browser, uden internetopkald udover at hente selve noterne, så din fremgang bliver på din egen maskine.
+Samlet træningsrum med kort fra [[Flashcards/Flashcards|flashcards]] og [[Self-Tests/Self-Tests|selv-tests]]. Vælg et fag og en tilstand. Alt kører lokalt i browseren, og fremgang gemmes kun lokalt.
 
 Der er tre tilstande:
 
-- **Lær** introducerer ét begreb ad gangen. Du ser spørgsmålet, tænker efter, og afslører så forklaringen. God til første gennemgang af et nyt emne.
-- **Test** stiller spørgsmålene i tilfældig rækkefølge. Du svarer selv, afslører facit, og bedømmer dig selv med Igen, Svær, God eller Let. Ingen karakter gemmes.
-- **Genlær** er spaced repetition. Kort du bedømmer Igen eller Svær kommer hurtigt igen og gentages, indtil de sidder fast. Din fremgang huskes per kort, så du kan fortsætte en anden dag.
+- **Lær** introducerer ét begreb ad gangen. Spørgsmålet vises først, derefter forklaringen. Egnet til første gennemgang af et nyt emne.
+- **Test** stiller spørgsmålene i tilfældig rækkefølge. Svaret afsløres, og kortet bedømmes med Igen, Svær, God eller Let. Ingen karakter gemmes.
+- **Genlær** er spaced repetition. Kort du bedømmer Igen eller Svær kommer hurtigt igen og gentages, indtil de sidder fast. Fremgang huskes per kort.
 
 <div id="studie-app" class="studie" data-studie-init="false">
   <div id="studie-setup" class="studie-setup"></div>

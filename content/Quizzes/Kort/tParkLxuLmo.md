@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Worked Examples on Auxiliary Equation w/ Repeated Roots - Differential Equations
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=tParkLxuLmo) (spil den med quiz i [[Quiz-afspilning#v-745061726b4c78754c6d6f|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=tParkLxuLmo). Se videoen med quiz i [[Quiz-afspilning#v-745061726b4c78754c6d6f|Quiz-afspilning]].
 
 ## 0:00-2:01
 

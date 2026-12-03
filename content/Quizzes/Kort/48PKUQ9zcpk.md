@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Direct Comparison Test for Convergence and Divergence
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=48PKUQ9zcpk) (spil den med quiz i [[Quiz-afspilning#v-3438504b5551397a63706b|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=48PKUQ9zcpk). Se videoen med quiz i [[Quiz-afspilning#v-3438504b5551397a63706b|Quiz-afspilning]].
 
 ## 0:00-2:00
 

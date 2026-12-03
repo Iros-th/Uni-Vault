@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: The Difference Between Direct and Limit Comparison Test
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=UKCfMpkJL3I) (spil den med quiz i [[Quiz-afspilning#v-554b43664d706b4a4c3349|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=UKCfMpkJL3I). Se videoen med quiz i [[Quiz-afspilning#v-554b43664d706b4a4c3349|Quiz-afspilning]].
 
 ## 0:00-2:02
 

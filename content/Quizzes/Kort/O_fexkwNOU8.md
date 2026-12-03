@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Introduction to Separable Differential Equations w/ Practice Problems
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=O_fexkwNOU8) (spil den med quiz i [[Quiz-afspilning#v-4f5f6665786b774e4f5538|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=O_fexkwNOU8). Se videoen med quiz i [[Quiz-afspilning#v-4f5f6665786b774e4f5538|Quiz-afspilning]].
 
 ## 0:00-2:01
 

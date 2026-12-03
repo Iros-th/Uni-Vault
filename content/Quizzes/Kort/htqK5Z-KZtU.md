@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Root Test for Convergence and Divergence
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=htqK5Z-KZtU) (spil den med quiz i [[Quiz-afspilning#v-6874714b355a2d4b5a7455|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=htqK5Z-KZtU). Se videoen med quiz i [[Quiz-afspilning#v-6874714b355a2d4b5a7455|Quiz-afspilning]].
 
 ## 0:00-2:02
 

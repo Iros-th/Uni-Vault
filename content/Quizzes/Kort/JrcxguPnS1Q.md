@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Exact Differential Equations: How to Find the Potential Function?
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=JrcxguPnS1Q) (spil den med quiz i [[Quiz-afspilning#v-4a7263786775506e533151|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=JrcxguPnS1Q). Se videoen med quiz i [[Quiz-afspilning#v-4a7263786775506e533151|Quiz-afspilning]].
 
 ## 0:00-2:02
 

@@ -7,11 +7,9 @@ tags:
   - videoquiz
 ---
 
-# Videoquiz: quiz mens du ser
+# Videoquiz
 
-Videoer fra Speedrun Maps, hvor der er genereret en quiz. Åbn **Quiz-afspilning**: videoen stopper ca. hvert andet minut og stiller 2-3 spørgsmål om det, der lige er blevet forklaret. Forkerte svar bliver til kort i Genlær i [[Studie]]. Afspilleren virker på den publicerede side (ikke inde i Obsidian, ligesom Studie).
-
-Nye videoer tilføjes med `tools/videoquiz/videoquiz.py` (se `tools/videoquiz/README.md`).
+Videoer fra Speedrun Maps med tilhørende quiz. I **Quiz-afspilning** stopper videoen ca. hvert andet minut og stiller 2-3 spørgsmål om det, der lige er blevet forklaret. Forkerte svar bliver til kort i Genlær i [[Studie]].
 
 ## Differential Equations and Infinite Series
 

@@ -10,7 +10,7 @@ tags:
 
 # Videoquiz-kort: Limit Comparison Test for Convergence and Divergence
 
-Kort genereret fra [videoen](https://www.youtube.com/watch?v=aMnan_zfA0A) (spil den med quiz i [[Quiz-afspilning#v-614d6e616e5f7a66413041|Quiz-afspilning]]). Forkerte svar i afspilleren lander automatisk i Genlær i [[Studie]].
+Kort fra [videoen](https://www.youtube.com/watch?v=aMnan_zfA0A). Se videoen med quiz i [[Quiz-afspilning#v-614d6e616e5f7a66413041|Quiz-afspilning]].
 
 ## 0:00-2:01
 

@@ -10,9 +10,9 @@ tags:
 
 # Quiz-afspilning
 
-Se en video fra dine Speedrun Maps med indbygget quiz. Cirka hvert andet minut stopper videoen og stiller 2-3 korte spørgsmål om det, der **lige** er blevet forklaret: multiple choice og ét kort-svar- eller udledningsspørgsmål. Svar (eller spring over), så kører videoen videre. Spørgsmål du svarer forkert på, bliver til kort i Genlær i [[Studie]], så de kommer igen senere. Alt gemmes lokalt i din browser.
+Video fra Speedrun Maps med indbygget quiz. Cirka hvert andet minut stopper videoen og stiller 2-3 korte spørgsmål om det, der **lige** er blevet forklaret: multiple choice og ét kort-svar- eller udledningsspørgsmål. Besvarelsen kan springes over, og videoen kører så videre. Forkert besvarede spørgsmål bliver til kort i Genlær i [[Studie]] og kommer igen senere. Fremgang gemmes lokalt i browseren.
 
-Spørgsmålene er genereret ud fra videoens undertekster og tjekket mod præcis det tidsudsnit, de handler om. Hver forklaring har et tidsstempel, du kan klikke på for at se klippet igen. Oversigten over alle videoer med quiz ligger i [[Quizzes/Videoquiz|Videoquiz]]. Afspilleren virker på den publicerede side, ikke inde i Obsidian (ligesom Studie).
+Hver forklaring har et tidsstempel, der linker til det relevante klip. Oversigten over alle videoer med quiz ligger i [[Quizzes/Videoquiz|Videoquiz]].
 
 <div id="vq-app" class="studie vq" data-vq-init="false">
   <div id="vq-picker" class="vq-picker"></div>
