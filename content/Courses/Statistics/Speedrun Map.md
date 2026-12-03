@@ -12,6 +12,8 @@ tags:
 
 # Speedrun Map: Statistics
 
+Kursus 02402 Statistik (Polyteknisk grundlag) eller 02403 Introduktion til matematisk statistik, 5 ECTS; de to kurser har samme kursusindhold. Kursusindholdet i kursusbasen: grafisk og tabellarisk vurdering af data (empiriske fordelinger, histogram, normal-plot, boxplot), modelformulering og modelkontrol, Poisson-, binomial-, eksponential- og normalfordelingen, estimation, test og konfidensintervaller for middelværdier, varianser og andele, regression, variansanalyse, kontingenstabeller, estimationsteori og simuleringsbaserede metoder.
+
 Rækkefølge gennem sandsynlighed og statistik: beskriv data, lær sandsynlighedsreglerne og de vigtige fordelinger, og brug dem så til at slutte fra stikprøve til population (konfidensintervaller og test). Inferensdelen hviler på normalfordelingen og den centrale grænseværdisætning.
 
 Se også [[Courses/Statistics/Begreber|Begreber]], [[Flashcards/Statistics Flashcards|flashcards]] og [[Self-Tests/Statistics Test|selvtesten]].
@@ -25,7 +27,7 @@ Se også [[Courses/Statistics/Begreber|Begreber]], [[Flashcards/Statistics Flash
 | 1 | Beskrivende statistik |
 | 2 | Sandsynlighedsregning |
 | 3 | Stokastiske variable og forventning |
-| 4 | Binomial- og Poisson-fordelingen |
+| 4 | Binomial-, Poisson- og eksponentialfordelingen |
 | 5 | Normalfordelingen |
 | 6 | Stikprøvefordeling og CLT |
 | 7 | Konfidensintervaller |
@@ -62,6 +64,7 @@ Supplement: [Khan Academy Statistics and Probability](https://www.khanacademy.or
 - **Histogram** (form: symmetrisk, skæv)
 - **Boxplot** og femtalsresumé
 - Skævhed og outliers' effekt på middelværdi vs. median
+- **qq-normal-plot**: ordnede observationer mod normalfordelingens kvantiler; punkter tæt på en ret linje tyder på normalfordelte data (modelkontrol)
 
 **Ressourcer:**
 - [StatQuest: histogrammer](https://www.youtube.com/watch?v=qBigTkBLU6g)
@@ -124,7 +127,7 @@ Supplement: [Khan Academy Statistics and Probability](https://www.khanacademy.or
 - [StatQuest: sandsynlighed er ikke likelihood](https://www.youtube.com/watch?v=pYxNSUDSFH4)
 - [OpenStax kap. 5 (Continuous Random Variables)](https://openstax.org/books/introductory-statistics-2e/pages/5-introduction)
 
-## 4. Binomial- og Poisson-fordelingen
+## 4. Binomial-, Poisson- og eksponentialfordelingen
 
 ### Binomialfordelingen
 
@@ -148,6 +151,13 @@ Supplement: [Khan Academy Statistics and Probability](https://www.khanacademy.or
 **Ressourcer:**
 - [The Organic Chemistry Tutor: intro til Poisson](https://www.youtube.com/watch?v=m0o-585xwW0)
 - [OpenStax kap. 4 (Poisson-afsnittet)](https://openstax.org/books/introductory-statistics-2e/pages/4-introduction)
+
+### Eksponentialfordelingen
+**Skal kunne:**
+- **Tæthed** f(x) = λe^(−λx) for x ≥ 0; fordelingsfunktion F(x) = 1 − e^(−λx)
+- **E[X] = 1/λ, Var(X) = 1/λ²**
+- Ventetid mellem hændelser i en Poisson-proces med rate λ
+- **Hukommelsesløshed**: P(X > s + t | X > s) = P(X > t)
 
 ## 5. Normalfordelingen
 
@@ -240,6 +250,8 @@ Supplement: [Khan Academy Statistics and Probability](https://www.khanacademy.or
 - **Mindste kvadraters linje** ŷ = b₀ + b₁x, b₁ = r·s_y/s_x
 - **R²** (forklaret varians) og **residualer**
 - Test af hældning H₀: β₁=0 og interval for β₁
+- **Multipel lineær regression** y = β₀ + β₁x₁ + … + β_px_p + ε; matrixform y = Xβ + ε med estimat β̂ = (XᵀX)⁻¹Xᵀy
+- Modelkontrol med residualplot og qq-plot af residualerne
 
 **Ressourcer:**
 - [StatQuest: Pearson-korrelation](https://www.youtube.com/watch?v=xZ_z8KWkhXE)
@@ -256,6 +268,8 @@ Supplement: [Khan Academy Statistics and Probability](https://www.khanacademy.or
 - **Goodness-of-fit** og **uafhængighedstest**: χ² = Σ(O−E)²/E
 - Forventede antal E = række·søjle/total; df
 - **Envejs-ANOVA**: F = MS_mellem/MS_inden
+- **Tovejs-ANOVA**: opdel variationen i to faktorer og residual, SST = SS(A) + SS(B) + SSE, med en F-test for hver faktor
+- **Kontingenstabeller** og test af andele i flere grupper
 
 **Ressourcer:**
 - [The Organic Chemistry Tutor: chi-i-anden test](https://www.youtube.com/watch?v=HKDqlYSLt68)
@@ -271,6 +285,7 @@ Supplement: [Khan Academy Statistics and Probability](https://www.khanacademy.or
 **Skal kunne:**
 - **Maximum likelihood**: maksimér L(θ) eller log-likelihood
 - **Biased vs. unbiased** (n−1 i s²)
+- **Konfidensinterval for varians**: (n−1)s²/σ² følger en χ²-fordeling med n−1 frihedsgrader
 - **Bootstrap**: gensample for at estimere usikkerhed/p-værdi
 
 **Ressourcer:**
